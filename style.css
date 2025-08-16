@@ -2,8 +2,9 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: serif;
-    background-color: 113F67;}
+    font-family: monospace;
+    background-color: 113F67;
+}
 
 .main{
    background-color: blueviolet;
